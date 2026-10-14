@@ -36,11 +36,11 @@ export interface TrackingOrder {
 export const BUSINESS_CONFIG = {
   name: "KlinKlin Laundry & Care",
   tagline: "Bersih Higienis, Rapi Sempurna, Wangi Tahan Lama",
-  phone: "+62 812-3456-7890",
-  whatsappNumber: "6281234567890", // Ganti dengan nomor WhatsApp aktif
-  address: "Jl. Melati Raya No. 45, Kebayoran Baru, Jakarta Selatan",
+  phone: "+62 821-7967-1166",
+  whatsappNumber: "6282179671166", // Ganti dengan nomor WhatsApp aktif
+  address: "Jl. pulau tabuan No. 45, way halim bandar lampung, lampung",
   operationalHours: "Setiap Hari: 07.00 - 21.00 WIB",
-  email: "halo@klinklinlaundry.com",
+  email: "hayqalkurniawan@gmail.com",
   freeDeliveryMinKm: "Gratis antar-jemput radius hingga 3 km (min. 5 kg)",
 };
 
